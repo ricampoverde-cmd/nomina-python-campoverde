@@ -1,60 +1,29 @@
-\# Sistema de nómina en Python
-
-
+# Sistema de nómina en Python
 
 Autor: Richard Fabian Campoverde Rosillo
 
-
-
 Programa de consola para validar cédula ecuatoriana, calcular ingresos y descuentos mensuales y mostrar el recibo de pago.
 
+## Requisitos
 
+- Python 3.10 o superior.
 
-\## Requisitos
-
-
-
-\- Python 3.10 o superior.
-
-
-
-\## Cómo ejecutar
-
-
+## Cómo ejecutar
 
 ```bash
-
-\# Windows
-
+# Windows
 py nomina.py
 
-
-
-\# macOS y Linux
-
+# macOS y Linux
 python3 nomina.py
-
 ```
 
+## Ejemplo de recibo
 
+![Recibo generado](captura_recibo.png)
 
-\## Ejemplo de recibo
-
-
-
-!\[Recibo generado](captura\_recibo.png)
-
-
-
-\## Mejoras de colaboradores
-
-
+## Mejoras de colaboradores
 
 | Colaborador | Usuario de GitHub | Mejora realizada | PR / Referencia |
-
 | --- | --- | --- | --- |
-
 | Por asignar | - | Pendiente | - |
-
-
-
