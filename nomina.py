@@ -52,6 +52,18 @@ def pedir_float(mensaje, permitir_cero=True):
         except ValueError:
             print("Error: Debe ingresar un valor numérico válido (use punto para decimales).")
 
+def pedir_texto(mensaje):
+    """Solicita un texto no vacío y limpia espacios innecesarios."""
+    while True:
+        # Elimina espacios al inicio/final, junta espacios dobles y capitaliza
+        texto = " ".join(input(mensaje).split()).title()
+        
+        if len(texto) == 0:
+            print("Error: Este campo no puede quedar vacío. Intente nuevamente.")
+        elif texto.isdigit():
+            print("Error: Este campo no puede contener solo números. Intente nuevamente.")
+        else:
+            return texto
 
 def pedir_horas_extra():
     """Solicita las horas extra como entero, validando que estén entre 0 y 60."""
@@ -72,7 +84,7 @@ def main():
     print("=" * 55)
 
     # 1. Ingreso de datos básicos
-    nombre_empleado = input("Nombre del empleado: ").strip()
+    nombre_empleado = pedir_texto("Nombre del empleado: ")
     numero_cedula = input("Número de cédula: ").strip()
 
     # Validación obligatoria antes de continuar
@@ -83,7 +95,7 @@ def main():
         return
 
     print("-> Cédula verificada correctamente.\n")
-    cargo = input("Cargo del empleado: ").strip()
+    cargo = pedir_texto("Cargo del empleado: ")
 
     # 2. Ingreso de datos numéricos con validación
     sueldo_base = pedir_float("Sueldo base mensual (USD): ", permitir_cero=False)
