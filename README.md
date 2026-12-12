@@ -24,6 +24,8 @@ python3 nomina.py
 
 ## Mejoras de colaboradores
 
-| Colaborador | Usuario de GitHub | Mejora realizada | PR / Referencia |
-| --- | --- | --- | --- |
+| Colaborador | Usuario de GitHub | Mejora realizada | Commit |
+| :--- | :--- | :--- | :--- |
+| Richard Cango | richardcango18-cloud | Agrega función `pedir_texto` para validar que el nombre no quede vacío ni contenga solo números | [Ver commit](https://github.com/ricampoverde-cmd/nomina-python-campoverde/commit/3db8bd919f8708932d5a899ec36120fd76df6066) |
+| Por asignar | - | Pendiente | - |
 | Por asignar | - | Pendiente | - |
