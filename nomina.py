@@ -124,6 +124,9 @@ def main():
     aporte_iess = total_ingresos * 0.0945
     total_descuentos = aporte_iess + anticipos
     sueldo_neto = total_ingresos - total_descuentos
+    
+    #Calculo de decimo tercer sueldo mensualizado / Hugo Quinteros
+    decimo_tercero = total_ingresos / 12
 
     # 5. Clasificación por rango salarial
     if sueldo_neto < 500:
@@ -154,6 +157,9 @@ def main():
     print("=" * 55)
     print(f"SUELDO NETO A RECIBIR    : $ {sueldo_neto:>10.2f}")
     print(f"CLASIFICACIÓN            : {rango_salarial}")
+    print("-" * 55)
+    print("INFORMACIÓN ADICIONAL:")
+    print(f"13ero mensualizado       : $ {decimo_tercero:>10.2f}")
     print("=" * 55)
 
     # Pausa final indispensable para que no se cierre rápido al abrir el .exe
