@@ -85,14 +85,19 @@ def main():
 
     # 1. Ingreso de datos básicos
     nombre_empleado = pedir_texto("Nombre del empleado: ")
-    numero_cedula = input("Número de cédula: ").strip()
-
+    # Mejora de validacion de cedula - Galo Jaramillo                             #numero_cedula = input("Número de cédula: ").strip()
+    while True:
+        numero_cedula = input("Número de cédula: ").strip()
+        if validar_cedula(numero_cedula):
+            break
+        else:
+            print("Cédula incorrecta, ingrese nuevamente.")
     # Validación obligatoria antes de continuar
-    if not validar_cedula(numero_cedula):
-        print("\n[!] CÉDULA INVÁLIDA: El número ingresado no corresponde a una cédula ecuatoriana válida.")
-        print("El programa finalizará sin realizar cálculos.")
-        input("\nPresione Enter para salir...")
-        return
+    #if not validar_cedula(numero_cedula):
+     #   print("\n[!] CÉDULA INVÁLIDA: El número ingresado no corresponde a una cédula ecuatoriana válida.")
+      #  print("El programa finalizará sin realizar cálculos.")
+       # input("\nPresione Enter para salir...")
+        #return
 
     print("-> Cédula verificada correctamente.\n")
     cargo = pedir_texto("Cargo del empleado: ")
